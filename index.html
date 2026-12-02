@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101113" />
+    <meta name="description" content="프론트엔드 개발자 문성준의 잔고예보와 Grize 프로젝트 기록" />
+    <title>문성준 | 프론트엔드 개발자</title>
+    <link rel="stylesheet" href="portfolio.css" />
+    <script defer src="portfolio.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#finance">프로젝트로 바로가기</a>
+    <header class="site-header" id="top">
+      <a href="#home" class="brand">문성준 <span>Frontend Developer</span></a>
+      <nav aria-label="프로젝트">
+        <a href="#finance">잔고예보</a>
+        <a href="#grize">Grize</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero shell" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">SSAFY 15기 · 프론트엔드 개발자</p>
+          <h1
+            ><span lang="en">Seongjun</span><br /><span lang="en">Mun</span
+            ><span class="hero-period">.</span></h1
+          >
+          <div class="hero-bottom">
+            <p
+              >문성준<br /><span>사용하기 편한 화면을 만들고,<br />문제가 생기면 원인을 찾아 해결합니다.</span></p
+            >
+          </div>
+        </div>
+        <p class="hero-side" lang="en">Frontend portfolio</p>
+      </section>
+      <section class="section-block shell skills reveal" id="skills" aria-labelledby="skills-title">
+        <div class="skills-heading">
+          <h2 id="skills-title">기술 스택</h2>
+        </div>
+        <div class="skills-groups">
+          <div class="skills-group">
+            <h3>웹 개발</h3>
+            <ul class="skills-items">
+              <li><span class="stack-icon icon-html" aria-hidden="true">HTML</span><span>HTML</span></li>
+              <li><span class="stack-icon icon-css" aria-hidden="true">CSS</span><span>CSS</span></li>
+              <li><span class="stack-icon icon-ts" aria-hidden="true">TS</span><span>TypeScript</span></li>
+              <li
+                ><span class="stack-icon icon-react" aria-hidden="true"
+                  ><svg viewBox="0 0 40 40" fill="none">
+                    <circle cx="20" cy="20" r="2.5" fill="currentColor" />
+                    <ellipse cx="20" cy="20" rx="17" ry="6.5" stroke="currentColor" stroke-width="1.6" />
+                    <ellipse
+                      cx="20"
+                      cy="20"
+                      rx="17"
+                      ry="6.5"
+                      transform="rotate(60 20 20)"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                    <ellipse
+                      cx="20"
+                      cy="20"
+                      rx="17"
+                      ry="6.5"
+                      transform="rotate(120 20 20)"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    /></svg></span
+                ><span>React</span></li
+              >
+            </ul>
+          </div>
+          <div class="skills-group">
+            <h3>게임 엔진</h3>
+            <ul class="skills-items">
+              <li
+                ><span class="stack-icon icon-phaser" aria-hidden="true"
+                  ><svg viewBox="0 0 40 40" fill="none">
+                    <path
+                      d="M11 14h18c3 0 4 3 5 7l1 5c.5 3-2 5-4 3l-5-4H14l-5 4c-2 2-4 0-4-3l1-5c1-4 2-7 5-7Z"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                    />
+                    <path
+                      d="M12 18v7m-3.5-3.5h7M26 20h.1M30 23h.1"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                    /></svg></span
+                ><span>Phaser 3</span></li
+              >
+            </ul>
+          </div>
+          <div class="skills-group">
+            <h3>브라우저 API</h3>
+            <ul class="skills-items">
+              <li
+                ><span class="stack-icon icon-canvas" aria-hidden="true"
+                  ><svg viewBox="0 0 40 40" fill="none">
+                    <rect x="5" y="7" width="30" height="25" rx="2" stroke="currentColor" stroke-width="2" />
+                    <path
+                      d="m11 25 6-6 5 4 7-9M11 34h18"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    /></svg></span
+                ><span>Canvas 2D</span></li
+              >
+              <li
+                ><span class="stack-icon icon-worker" aria-hidden="true"
+                  ><svg viewBox="0 0 40 40" fill="none">
+                    <circle cx="20" cy="20" r="5" stroke="currentColor" stroke-width="2.2" />
+                    <circle cx="20" cy="6" r="3" stroke="currentColor" stroke-width="2" />
+                    <circle cx="8" cy="27" r="3" stroke="currentColor" stroke-width="2" />
+                    <circle cx="32" cy="27" r="3" stroke="currentColor" stroke-width="2" />
+                    <path
+                      d="M20 9v6M11 25l5-3M29 25l-5-3"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    /></svg></span
+                ><span>Web Worker</span></li
+              >
+            </ul>
+          </div>
+        </div>
+      </section>
+      <article id="finance" class="project finance">
+        <div class="project-cover">
+          <header class="project-intro shell reveal">
+            <p class="section-label">금융 서비스 <span>SSAFY 특화 프로젝트 2위</span></p>
+            <div class="intro-grid">
+              <h2>잔고예보</h2>
+              <div>
+                <p class="lead">정산과 지출을 반영해<br />앞으로의 잔액을 예측합니다.</p>
+                <p class="project-summary">소상공인이 자금이 부족해질 날을 미리 확인할 수 있습니다.</p>
+                <p class="project-meta"
+                  >6인 팀<br />React · TypeScript · Canvas 2D · WebGL</p
+                >
+              </div>
+            </div>
+          </header>
+          <figure class="wide-figure shell reveal">
+            <img
+              width="1600"
+              height="850"
+              src="assets/forecast.webp"
+              alt="잔고예보의 잔액 차트와 자금 지갑 화면"
+            />
+            <figcaption>정산 예정일과 고정비를 반영한 30일 잔액 예보</figcaption>
+          </figure>
+        </div>
+        <section class="section-block shell contribution reveal" id="finance-contribution" aria-labelledby="finance-contribution-title">
+          <div class="contribution-heading">
+            <p class="section-label">잔고예보 · 프론트엔드</p>
+            <h2 id="finance-contribution-title">주요 담당 업무</h2>
+            <figure>
+              <img src="assets/forecast.webp" width="1600" height="850" loading="lazy" alt="잔고예보 잔액 차트 화면" />
+            </figure>
+          </div>
+          <div class="contribution-list">
+            <div><h3>잔액 차트와 날짜 선택</h3><p>날짜 카드와 차트의 선택 상태를 연결했습니다.</p></div>
+            <div><h3>신고 자료 화면</h3><p>신고서 초안 화면과 인증이 필요한 파일 다운로드를 구현했습니다.</p></div>
+            <div><h3>배경 렌더링 개선</h3><p>지갑을 여닫을 때 배경 필름이 다시 만들어지는 문제를 고쳤습니다.</p></div>
+          </div>
+        </section>
+        <section class="section-block shell split reveal">
+          <div>
+            <p class="section-label">잔액 차트</p>
+            <h3>실제 잔액과 예측 잔액<br />하나의 차트에</h3>
+            <p class="body-copy"
+              >날짜 카드와 차트의 선택을 연결했습니다. 어느 쪽에서 날짜를 선택해도 같은 날의 잔액이 표시됩니다.</p
+            >
+          </div>
+          <div class="media-group image-cycle" data-image-cycle>
+            <figure>
+              <div class="cycle-stack">
+                <img
+                  class="cycle-current"
+                  width="1038"
+                  height="683"
+                  src="assets/date-selection-complete.png"
+                  alt="날짜 선택에 따라 차트 선택이 바뀌는 잔고예보 화면"
+                />
+                <img width="1038" height="683" src="assets/date-selection-1.png" alt="" aria-hidden="true" />
+                <img width="1038" height="683" src="assets/date-selection-2.png" alt="" aria-hidden="true" />
+              </div>
+              <figcaption>날짜 선택 화면 발췌 · 데모 데이터</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="section-block shell split reverse reveal">
+          <div>
+            <p class="section-label">인증과 파일 다운로드</p>
+            <h3>인증이 필요한 신고서를<br />파일로 저장하기</h3>
+            <p class="body-copy"
+              >인증 헤더를 보내고, 401 응답 시 토큰 갱신과 재시도를 거쳐 파일을 Blob으로 받습니다. 서버가 보낸
+              <code>filename*</code>을 우선 읽어 한글 파일명을 사용합니다.</p
+            >
+            <p class="small-note"
+              >파일명 파싱 테스트에서 한글 이름, 일반 이름, 헤더가 없는 경우를 확인했습니다. 토큰 만료와 갱신
+              실패의 브라우저 재현 기록은 확인하지 못했습니다.</p
+            >
+          </div>
+          <figure>
+            <img
+              width="2880"
+              height="1415"
+              src="assets/report.webp"
+              loading="lazy"
+              alt="잔고예보 신고서 초안 화면"
+            />
+            <figcaption>신고서 초안 화면</figcaption>
+          </figure>
+        </section>
+        <section class="story shell">
+          <div class="analysis-stage wallet-showcase" data-case-sequence="wallet">
+            <span class="case-stop" id="finance-wallet-open" aria-hidden="true"
+              ><span id="wallet-open"></span
+            ></span>
+            <span class="case-stop" id="finance-wallet-closed" aria-hidden="true"
+              ><span id="wallet-closed"></span><span id="finance-wallet-compare"></span><span id="wallet-compare"></span
+            ></span>
+            <div class="case-frame">
+              <div class="case-topline">
+                <span>지갑 크기와 차트</span>
+                <nav class="case-progress" aria-label="지갑 화면 비교">
+                  <a href="#finance-wallet-open" aria-current="step">펼침</a>
+                  <a href="#finance-wallet-closed">접힘</a>
+                </nav>
+              </div>
+              <section class="wallet-shared" aria-label="지갑 화면">
+                <div class="wallet-content">
+                  <div class="wallet-copy">
+                    <p class="section-label">문제 상황 · 자금 지갑</p>
+                    <h3 class="wallet-title"
+                      ><span data-wallet-heading="open">지갑을 펼쳤을 때</span
+                      ><span data-wallet-heading="closed" aria-hidden="true">지갑을 접었을 때</span></h3
+                    >
+                    <p>지갑을 여닫으면 같은 화면에서 차트 너비가 달라집니다.</p>
+                  </div>
+                  <figure class="wallet-single">
+                    <div class="monitor">
+                      <div class="monitor-screen wallet-screen">
+                        <img
+                          width="1600"
+                          height="1050"
+                          src="assets/wallet-open-monitor.png"
+                          loading="lazy"
+                          data-wallet-image="open"
+                          alt="같은 화면에서 차트 옆에 자금 지갑을 펼친 상태"
+                        />
+                        <img
+                          width="1600"
+                          height="1050"
+                          src="assets/wallet-closed-monitor.png"
+                          loading="lazy"
+                          data-wallet-image="closed"
+                          aria-hidden="true"
+                          alt="같은 화면에서 지갑을 오른쪽으로 접어 차트가 넓어진 상태"
+                        />
+                      </div>
+                    </div>
+                    <figcaption>동일한 화면 크기 · 로컬 데모</figcaption>
+                  </figure>
+                </div>
+              </section>
+              <section class="case-page wallet-placeholder" data-case-panel="open" aria-label="지갑 펼침">
+              </section>
+              <section class="case-page wallet-placeholder" data-case-panel="closed" aria-label="지갑 접힘">
+              </section>
+            </div>
+          </div>
+          <section class="section-block reproduction reveal" aria-labelledby="freeze-title">
+            <div class="recording-copy">
+              <p class="section-label">수정 전 · 로컬 재현</p>
+              <h3 id="freeze-title">화면이 멈추는 순간</h3>
+              <p class="body-copy"
+                >비가 내리는 화면에서 지갑을 여닫으면 갱신 시계가 잠시 멈췄다가 건너뜁니다. 영상 재생 시간과 비교해 확인할 수 있습니다.</p
+              >
+              <p class="small-note"
+                >데모 데이터로 지갑 크기를 조절했습니다. 기존 날씨 레이어를 숨기고 수정 전 코드 레이어를
+                덧붙인 재현이며, FPS를 측정한 영상은 아닙니다.</p
+              >
+            </div>
+            <figure class="recording-media">
+              <div class="recording-player">
+                <video
+                  muted
+                  playsinline
+                  loop
+                  preload="metadata"
+                  poster="assets/wallet-before-poster.jpg"
+                  data-recording
+                  aria-label="수정 전 코드로 자금 지갑을 여닫는 로컬 재현 영상"
+                  ><source src="assets/wallet-before-reproduction.mp4" type="video/mp4" /></video
+                ><span class="recording-clock" aria-hidden="true">영상 재생 <output>0.0초</output></span>
+              </div>
+              <figcaption>화면 갱신 시계는 테스트용 표시이며, 두 시계의 시작 시각은 다릅니다.</figcaption>
+            </figure>
+          </section>
+          <div class="analysis-stage" data-case-sequence="finance">
+            <span class="case-stop" id="finance-cause" aria-hidden="true"></span>
+            <span class="case-stop" id="finance-solution" aria-hidden="true"></span>
+            <span class="case-stop" id="finance-result" aria-hidden="true"></span>
+            <div class="case-frame">
+              <div class="case-topline">
+                <span>Canvas 렌더링</span>
+                <nav class="case-progress" aria-label="문제 해결 과정">
+                  <a href="#finance-cause" aria-current="step">원인</a>
+                  <a href="#finance-solution">해결</a>
+                  <a href="#finance-result">결과</a>
+                </nav>
+              </div>
+              <section class="case-page" data-case-panel="cause">
+                <div class="case-center">
+                  <p class="section-label">문제의 원인</p>
+                  <h3>너비가 바뀔 때마다<br />배경을 다시 만들었습니다</h3>
+                  <p class="body-copy"
+                    >지갑을 여닫으면 ResizeObserver가 차트 크기 변화를 감지합니다. 그때마다 필름의 픽셀을 다시
+                    계산했습니다.</p
+                  >
+                  <div class="case-chain">
+                    <span>지갑 너비 변경</span><span aria-hidden="true">→</span><span>차트 크기 변경</span
+                    ><span aria-hidden="true">→</span><strong>필름 재생성</strong>
+                  </div>
+                </div>
+              </section>
+              <section class="case-page" data-case-panel="solution">
+                <div class="case-center">
+                  <p class="section-label">해결 방법</p>
+                  <h3>한 번 만든 필름을 다시 사용했습니다</h3>
+                  <p class="body-copy">이미 만들었다면 생성을 건너뛰고 기존 필름을 새 크기로 그립니다.</p>
+                  <div class="code-comparison">
+                    <div>
+                      <h4>수정 전 <span>windowWeather.ts</span></h4
+                      ><pre><code>film.width = width;
+film.height = height;
+const grain = filmCtx.createImageData(width, height);</code></pre
+                      ><p>크기가 바뀔 때마다 필름을 생성</p>
+                    </div>
+                    <div class="after-code">
+                      <h4>수정 후 <span>windowWeather.ts</span></h4
+                      ><pre><code>if (filmMade) return;
+filmMade = true;
+film.width = width;
+film.height = height;
+const grain = filmCtx.createImageData(width, height);</code></pre
+                      ><p>생성 여부를 확인해 반복 계산 방지</p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <section class="case-page" data-case-panel="result">
+                <div class="case-center case-result">
+                  <p class="section-label">로컬 확인</p>
+                  <h3>필름 추가 생성 횟수</h3><strong>4회 <i>→</i> 0회</strong
+                  ><p class="body-copy"
+                    >지갑을 네 번 여닫아 수정 전후의 추가 생성 횟수를 비교했습니다. FPS는 측정하지
+                    않았습니다.</p
+                  >
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </article>
+      <article id="grize" class="project grize">
+        <div class="project-cover">
+          <header class="project-intro shell reveal">
+            <p class="section-label">브라우저 액션 로그라이트 <span>SSAFY 자율 프로젝트 3위</span></p>
+            <div class="intro-grid">
+              <h2 lang="en">Grize</h2>
+              <div>
+                <p class="lead">보스의 기술을 얻어<br />다음 전투를 이어갑니다.</p>
+                <p class="project-summary">원정과 협동 생존 모드를 즐길 수 있는 브라우저 액션 로그라이트입니다.</p>
+                <p class="project-meta"
+                  >7인 팀<br />Phaser 3 · TypeScript · Web Worker</p
+                >
+              </div>
+            </div>
+          </header>
+          <figure class="game-visual reveal">
+            <img
+              width="1600"
+              height="900"
+              src="assets/grize.webp"
+              loading="lazy"
+              alt="Grize의 어두운 성과 게임 캐릭터가 담긴 화면"
+            />
+            <figcaption class="shell">Grize · 팀 작업 화면</figcaption>
+          </figure>
+        </div>
+        <section class="section-block shell contribution reveal" id="grize-contribution" aria-labelledby="grize-contribution-title">
+          <div class="contribution-heading">
+            <p class="section-label">Grize · 게임 클라이언트</p>
+            <h2 id="grize-contribution-title">주요 담당 업무</h2>
+            <figure>
+              <img src="assets/grash-battle-2-still.webp" width="900" height="350" loading="lazy" alt="그라쉬 보스 전투 화면" />
+              <figcaption>로컬 개발 모드 재현 · 캐릭터 아트 팀 작업</figcaption>
+            </figure>
+          </div>
+          <div class="contribution-list">
+            <div><h3>보스 전투</h3><p>AI 초안을 바탕으로 보스 이동 속도와 대시 효과를 조정했습니다.</p></div>
+            <div><h3>심연의 탑 랭킹</h3><p>층 기록을 서버에 보내고 랭킹에 표시했습니다. 서버 검증과 테스트에도 참여했습니다.</p></div>
+            <div><h3>협동 전투 유지</h3><p>방장 화면이 멈출 때 동료 화면도 멈추는 문제를 개선했습니다.</p></div>
+          </div>
+        </section>
+        <section class="section-block boss-pattern shell reveal">
+          <div class="story-head narrow">
+            <p class="section-label">원정 모드 · 보스 패턴</p>
+            <h3>공격을 이어가는<br />그라쉬의 추격</h3>
+            <p class="body-copy"
+              >Claude로 공격과 스킬 패턴의 초안을 만든 뒤, 보스방에서 확인한 이동 속도와 대시 효과의 수정을 요청했습니다.</p
+            >
+            <p class="body-copy motion-explain"
+              >연타 도중 거리가 벌어지면 다음 공격을 저장하고 대시 후 이어갑니다. 현재 동작의 타격 판정을 모두
+              처리한 뒤 다음 동작으로 전환합니다.</p
+            >
+          </div>
+          <div class="media-group sequence" aria-label="그라쉬 공격 연계">
+            <div class="motions">
+              <figure>
+                <img
+                  width="900"
+                  height="350"
+                  src="assets/grash-battle-1-still.webp"
+                  data-motion="assets/grash-battle-1.gif"
+                  loading="lazy"
+                  alt="실제 전투에서 그라쉬가 두 번째 공격을 하고 플레이어가 물러나는 장면"
+                />
+                <figcaption
+                  ><strong>2타 후 거리 확인</strong
+                  ><span>연타 도중 플레이어와 거리가 벌어졌는지 확인합니다.</span></figcaption
+                >
+              </figure>
+              <figure>
+                <img
+                  width="900"
+                  height="350"
+                  src="assets/grash-battle-2-still.webp"
+                  data-motion="assets/grash-battle-2.gif"
+                  loading="lazy"
+                  alt="실제 전투에서 그라쉬가 물러난 플레이어를 향해 대시하는 장면"
+                />
+                <figcaption
+                  ><strong>대시로 추격</strong
+                  ><span>다음 공격을 저장하고 대시로 거리를 좁힙니다.</span></figcaption
+                >
+              </figure>
+              <figure>
+                <img
+                  width="900"
+                  height="350"
+                  src="assets/grash-battle-3-still.webp"
+                  data-motion="assets/grash-battle-3.gif"
+                  loading="lazy"
+                  alt="대시 후 그라쉬가 세 번째 공격을 이어가는 실제 전투 장면"
+                />
+                <figcaption
+                  ><strong>저장한 3타 재개</strong
+                  ><span>대시가 끝나면 저장한 공격부터 이어갑니다.</span></figcaption
+                >
+              </figure>
+            </div>
+            <p class="small-note"
+              >로컬 개발 모드 재현 · 자동 키 입력 · 약 0.67배속<br />캐릭터 아트는 팀 작업</p
+            >
+            <div class="motion-controls">
+              <button class="sequence-prev" type="button" aria-label="이전 동작">←</button
+              ><span class="sequence-position" aria-live="off">1 / 3</span
+              ><button class="sequence-next" type="button" aria-label="다음 동작">→</button>
+            </div>
+          </div>
+        </section>
+        <section class="section-block shell ranking reveal">
+          <div>
+            <p class="section-label">심연의 탑 · 랭킹</p>
+            <h3>서버가 인정한 기록을<br />화면에 반영했습니다</h3>
+            <p class="body-copy"
+              >게임 시작 시 판 ID를 받고, 층을 넘을 때마다 ID와 도달 층을 전송합니다. 서버는 경과 시간에 따라
+              인정할 수 있는 도달 층을 제한합니다. 클라이언트는 서버에서 확인한 순위와 도달 층을 보여줍니다.</p
+            >
+            <p class="small-note">클라이언트 연동과 서버 검증·테스트에 참여했습니다. 화면은 시연 데이터입니다.</p>
+          </div>
+          <figure>
+            <img
+              width="480"
+              height="401"
+              src="assets/ranking.webp"
+              loading="lazy"
+              alt="시연 데이터가 표시된 심연의 탑 랭킹 화면"
+            />
+            <figcaption>심연의 탑 랭킹</figcaption>
+          </figure>
+        </section>
+        <section class="story coop shell">
+          <div class="story-stage reveal">
+            <div class="story-head">
+              <p class="section-label">문제 해결 · 협동 생존 모드</p>
+              <h3>방장이 탭을 바꾸면<br />동료 화면의 적도 멈췄습니다</h3>
+              <p class="body-copy"
+                >방장 브라우저가 적의 위치를 계산합니다. 방장의 화면 프레임이 중단되면 동료가 상태 메시지를
+                받아도 적의 위치는 갱신되지 않았습니다.</p
+              >
+            </div>
+            <div class="media-group">
+              <div class="pair">
+                <figure>
+                  <img
+                    width="796"
+                    height="299"
+                    src="assets/coop-paused-still.webp"
+                    data-motion="assets/coop-paused.gif"
+                    loading="lazy"
+                    alt="동료 화면에서 적 위치가 멈춘 상황"
+                  />
+                  <figcaption>Worker 신호 차단 · 전투 시각 2.15초 → 2.15초</figcaption>
+                </figure>
+                <figure>
+                  <img
+                    width="796"
+                    height="299"
+                    src="assets/coop-running-still.webp"
+                    data-motion="assets/coop-running.gif"
+                    loading="lazy"
+                    alt="Worker 신호를 복구해 적 위치가 바뀌는 동료 화면"
+                  />
+                  <figcaption>Worker 신호 복구 · 전투 시각 2.93초 → 5.98초</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="small-note"
+              >로컬 2인 세션에서 방장의 Phaser 프레임을 강제로 중단하고 Worker 신호를 차단·복구해 동료 화면을
+              비교했습니다. 전투 시각은 각 조건에서 3.2초간 별도 측정했습니다.</p
+            >
+          </div>
+          <div class="analysis-stage" data-case-sequence="grize">
+            <span class="case-stop" id="grize-cause" aria-hidden="true"></span>
+            <span class="case-stop" id="grize-solution" aria-hidden="true"></span>
+            <span class="case-stop" id="grize-result" aria-hidden="true"></span>
+            <div class="case-frame">
+              <div class="case-topline">
+                <span>협동 생존 모드</span>
+                <nav class="case-progress" aria-label="문제 해결 과정">
+                  <a href="#grize-cause" aria-current="step">원인</a>
+                  <a href="#grize-solution">해결</a>
+                  <a href="#grize-result">결과</a>
+                </nav>
+              </div>
+              <section class="case-page" data-case-panel="cause">
+                <div class="case-center">
+                  <p class="section-label">문제의 원인</p>
+                  <h3>방장의 게임 루프가 멈추면<br />적의 위치도 갱신되지 않았습니다</h3>
+                  <p class="body-copy"
+                    >적 시뮬레이션은 방장이 수행합니다. 게임 루프가 멈춘 동안 같은 상태의 메시지가 다시 전달될
+                    수 있습니다.</p
+                  >
+                  <div class="case-chain">
+                    <span>방장 프레임 중단</span><span aria-hidden="true">→</span
+                    ><span>적 위치 계산 중단</span><span aria-hidden="true">→</span
+                    ><strong>동료 화면 정지</strong>
+                  </div>
+                </div>
+              </section>
+              <section class="case-page" data-case-panel="solution">
+                <div class="case-center">
+                  <p class="section-label">해결 방법</p>
+                  <h3>멈춘 동안 게임 루프를 직접 갱신했습니다</h3>
+                  <p class="body-copy"
+                    >Worker 신호를 받은 메인 스레드가 정상 프레임이 끊겼을 때만 tick()을 호출합니다.</p
+                  >
+                  <div class="code-comparison">
+                    <div>
+                      <h4>수정 전 <span>coop.ts · 협동 설정</span></h4
+                      ><pre><code>const { net, runId } = c;</code></pre
+                      ><p>협동 설정에 프레임 보충 로직이 없었습니다.</p>
+                    </div>
+                    <div class="after-code">
+                      <h4>수정 후 <span>coop.ts · 설정과 콜백</span></h4
+                      ><pre><code>const stopTicking = keepTicking(scene.game);
+const { net, runId } = c;
+
+let mine = -1;
+worker.onmessage = () =&gt; {
+  const loop = game.loop;
+  if (loop.now !== mine &amp;&amp;
+      performance.now() - loop.now &lt; COOP.stallMs)
+    return;
+  loop.tick();
+  mine = loop.now;
+};</code></pre
+                      ><p>최근 정상 프레임이 있으면 신호를 건너뜁니다.</p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <section class="case-page" data-case-panel="result">
+                <div class="case-center case-result">
+                  <p class="section-label">콜백 테스트</p>
+                  <h3>프레임 상태에 따른 수동 갱신</h3><strong class="case-count">0회 · 2회 · 0회</strong
+                  ><p class="body-copy"
+                    >정상 프레임에서는 직접 갱신하지 않았습니다. 중단된 동안 신호 두 번에 맞춰 2회 갱신했고,
+                    정상 복귀 후에는 추가 갱신이 없었습니다.</p
+                  >
+                  <p class="small-note">콜백 테스트와 로컬 2인 세션 재현을 확인했습니다.</p>
+                </div>
+                <footer class="end-links">
+                  <p>문성준 <span>Frontend Developer</span></p
+                  ><a href="#top">맨 위로 ↑</a>
+                </footer>
+              </section>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
